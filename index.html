@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Customer Support Ticketing System</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="header-content">
+          <div class="logo-section">
+            <div class="logo">
+              <i class="fas fa-headphones"></i>
+            </div>
+            <div class="logo-text">
+              <h1>Simra Support Center</h1>
+              <p>Customer Support Ticketing System</p>
+            </div>
+          </div>
+
+          <div class="header-actions">
+            <button class="btn-primary">
+              <i class="fas fa-plus"></i>
+              New Ticket
+            </button>
+            <div class="notification-icon">
+              <i class="fas fa-bell"></i>
+              <span class="notification-badge">3</span>
+            </div>
+            <div class="settings-icon">
+              <i class="fas fa-cog"></i>
+            </div>
+            <div class="user-profile">
+              <img
+                src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face"
+                alt="Agent"
+                class="avatar"
+              />
+              <span>Alex Chen</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <div class="container">
+        <!-- Stats Cards -->
+        <div class="stats-grid">
+          <div class="stat-card stat-blue">
+            <div class="stat-content">
+              <div class="stat-info">
+                <p class="stat-label">Total Tickets</p>
+                <p class="stat-value">5</p>
+              </div>
+              <div class="stat-icon">
+                <i class="fas fa-chart-line"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="stat-card stat-orange">
+            <div class="stat-content">
+              <div class="stat-info">
+                <p class="stat-label">Open Tickets</p>
+                <p class="stat-value">2</p>
+              </div>
+              <div class="stat-icon">
+                <i class="fas fa-exclamation-circle"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="stat-card stat-purple">
+            <div class="stat-content">
+              <div class="stat-info">
+                <p class="stat-label">In Progress</p>
+                <p class="stat-value">2</p>
+              </div>
+              <div class="stat-icon">
+                <i class="fas fa-clock"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="stat-card stat-green">
+            <div class="stat-content">
+              <div class="stat-info">
+                <p class="stat-label">Resolved</p>
+                <p class="stat-value">1</p>
+              </div>
+              <div class="stat-icon">
+                <i class="fas fa-check-circle"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar">
+          <div class="search-section">
+            <div class="search-input">
+              <i class="fas fa-search"></i>
+              <input
+                type="text"
+                placeholder="Search tickets by title, customer, or ID..."
+              />
+            </div>
+          </div>
+
+          <div class="filter-section">
+            <select class="filter-select">
+              <option>All Status</option>
+              <option>Open</option>
+              <option>In Progress</option>
+              <option>Resolved</option>
+              <option>Closed</option>
+            </select>
+
+            <select class="filter-select">
+              <option>All Priority</option>
+              <option>Low</option>
+              <option>Medium</option>
+              <option>High</option>
+              <option>Urgent</option>
+            </select>
+
+            <select class="filter-select">
+              <option>All Categories</option>
+              <option>Technical</option>
+              <option>Billing</option>
+              <option>General</option>
+              <option>Feature Request</option>
+            </select>
+
+            <select class="filter-select">
+              <option>Sort by Updated</option>
+              <option>Sort by Created</option>
+              <option>Sort by Priority</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Tickets Section -->
+        <div class="tickets-section">
+          <div class="section-header">
+            <h2>Tickets (5)</h2>
+          </div>
+
+          <div class="tickets-grid">
+            <!-- Ticket 1 -->
+            <div class="ticket-card">
+              <div class="ticket-header">
+                <div class="ticket-info">
+                  <div class="ticket-meta">
+                    <span class="ticket-id">TKT-001</span>
+                    <span class="priority-badge priority-high">
+                      <span class="priority-dot">●</span>
+                      HIGH
+                    </span>
+                  </div>
+                  <h3 class="ticket-title">
+                    Unable to access dashboard after login
+                  </h3>
+                </div>
+                <div class="status-badge status-open">
+                  <i class="fas fa-exclamation-circle"></i>
+                  OPEN
+                </div>
+              </div>
+
+              <div class="customer-info">
+                <img
+                  src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&h=150&fit=crop&crop=face"
+                  alt="Sarah Johnson"
+                  class="customer-avatar"
+                />
+                <div class="customer-details">
+                  <p class="customer-name">Sarah Johnson</p>
+                  <p class="customer-email">sarah.johnson@email.com</p>
+                </div>
+                <div class="assignee-info">
+                  <i class="fas fa-user"></i>
+                  <img
+                    src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face"
+                    alt="Alex Chen"
+                    class="assignee-avatar"
+                  />
+                </div>
+              </div>
+
+              <div class="category-tags">
+                <span class="category-badge category-technical">Technical</span>
+                <span class="tag-badge">#dashboard</span>
+                <span class="tag-badge">#login-issue</span>
+              </div>
+
+              <div class="last-message">
+                <p class="message-content">
+                  Hi Sarah, thank you for reaching out. I'm looking into this
+                  issue for you. Can you please tell me which browser you're
+                  using...
+                </p>
+                <div class="message-meta">
+                  <span class="message-author">🎧 Agent • Alex Chen</span>
+                  <span class="message-time">2:22 PM</span>
+                </div>
+              </div>
+
+              <div class="ticket-footer">
+                <div class="ticket-stats">
+                  <div class="stat-item">
+                    <i class="fas fa-comment"></i>
+                    <span>2</span>
+                  </div>
+                  <div class="stat-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Updated Jan 15</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ticket 2 -->
+            <div class="ticket-card">
+              <div class="ticket-header">
+                <div class="ticket-info">
+                  <div class="ticket-meta">
+                    <span class="ticket-id">TKT-002</span>
+                    <span class="priority-badge priority-medium">
+                      <span class="priority-dot">●</span>
+                      MEDIUM
+                    </span>
+                  </div>
+                  <h3 class="ticket-title">
+                    Billing discrepancy on latest invoice
+                  </h3>
+                </div>
+                <div class="status-badge status-in-progress">
+                  <i class="fas fa-play-circle"></i>
+                  IN PROGRESS
+                </div>
+              </div>
+
+              <div class="customer-info">
+                <img
+                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face"
+                  alt="Michael Rodriguez"
+                  class="customer-avatar"
+                />
+                <div class="customer-details">
+                  <p class="customer-name">Michael Rodriguez</p>
+                  <p class="customer-email">michael.r@company.com</p>
+                </div>
+                <div class="assignee-info">
+                  <i class="fas fa-user"></i>
+                  <img
+                    src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face"
+                    alt="Emma Wilson"
+                    class="assignee-avatar"
+                  />
+                </div>
+              </div>
+
+              <div class="category-tags">
+                <span class="category-badge category-billing">Billing</span>
+                <span class="tag-badge">#billing</span>
+                <span class="tag-badge">#invoice</span>
+              </div>
+
+              <div class="last-message">
+                <p class="message-content">
+                  Hi Michael, I've reviewed your account and I can see the
+                  discrepancy. The additional $40 charge is for API usage that
+                  exceeded your plan limits...
+                </p>
+                <div class="message-meta">
+                  <span class="message-author">🎧 Agent • Emma Wilson</span>
+                  <span class="message-time">11:45 AM</span>
+                </div>
+              </div>
+
+              <div class="ticket-footer">
+                <div class="ticket-stats">
+                  <div class="stat-item">
+                    <i class="fas fa-comment"></i>
+                    <span>2</span>
+                  </div>
+                  <div class="stat-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Updated Jan 15</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ticket 3 -->
+            <div class="ticket-card">
+              <div class="ticket-header">
+                <div class="ticket-info">
+                  <div class="ticket-meta">
+                    <span class="ticket-id">TKT-003</span>
+                    <span class="priority-badge priority-low">
+                      <span class="priority-dot">●</span>
+                      LOW
+                    </span>
+                  </div>
+                  <h3 class="ticket-title">
+                    Feature request: Dark mode support
+                  </h3>
+                </div>
+                <div class="status-badge status-open">
+                  <i class="fas fa-exclamation-circle"></i>
+                  OPEN
+                </div>
+              </div>
+
+              <div class="customer-info">
+                <img
+                  src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&h=150&fit=crop&crop=face"
+                  alt="Lisa Park"
+                  class="customer-avatar"
+                />
+                <div class="customer-details">
+                  <p class="customer-name">Lisa Park</p>
+                  <p class="customer-email">lisa.park@design.co</p>
+                </div>
+              </div>
+
+              <div class="category-tags">
+                <span class="category-badge category-feature"
+                  >Feature Request</span
+                >
+                <span class="tag-badge">#feature-request</span>
+                <span class="tag-badge">#ui</span>
+              </div>
+
+              <div class="last-message">
+                <p class="message-content">
+                  Would love to see dark mode support added to the application.
+                  Many users have been requesting this feature. It would really
+                  improve the user experience...
+                </p>
+                <div class="message-meta">
+                  <span class="message-author">👤 Customer • Lisa Park</span>
+                  <span class="message-time">4:20 PM</span>
+                </div>
+              </div>
+
+              <div class="ticket-footer">
+                <div class="ticket-stats">
+                  <div class="stat-item">
+                    <i class="fas fa-comment"></i>
+                    <span>1</span>
+                  </div>
+                  <div class="stat-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Updated Jan 13</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ticket 4 -->
+            <div class="ticket-card">
+              <div class="ticket-header">
+                <div class="ticket-info">
+                  <div class="ticket-meta">
+                    <span class="ticket-id">TKT-004</span>
+                    <span class="priority-badge priority-urgent">
+                      <span class="priority-dot">●</span>
+                      URGENT
+                    </span>
+                  </div>
+                  <h3 class="ticket-title">
+                    Critical: Payment processing failure
+                  </h3>
+                </div>
+                <div class="status-badge status-in-progress">
+                  <i class="fas fa-play-circle"></i>
+                  IN PROGRESS
+                </div>
+              </div>
+
+              <div class="customer-info">
+                <img
+                  src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&h=150&fit=crop&crop=face"
+                  alt="David Kim"
+                  class="customer-avatar"
+                />
+                <div class="customer-details">
+                  <p class="customer-name">David Kim</p>
+                  <p class="customer-email">david.kim@enterprise.com</p>
+                </div>
+                <div class="assignee-info">
+                  <i class="fas fa-user"></i>
+                  <img
+                    src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face"
+                    alt="Alex Chen"
+                    class="assignee-avatar"
+                  />
+                </div>
+              </div>
+
+              <div class="category-tags">
+                <span class="category-badge category-technical">Technical</span>
+                <span class="tag-badge">#critical</span>
+                <span class="tag-badge">#payment</span>
+                <span class="tag-badge">#urgent</span>
+              </div>
+
+              <div class="last-message">
+                <p class="message-content">
+                  Hi David, I've escalated this to our engineering team
+                  immediately. We're investigating the payment gateway issues
+                  and will provide updates every 30 minutes...
+                </p>
+                <div class="message-meta">
+                  <span class="message-author">🎧 Agent • Alex Chen</span>
+                  <span class="message-time">9:00 AM</span>
+                </div>
+              </div>
+
+              <div class="ticket-footer">
+                <div class="ticket-stats">
+                  <div class="stat-item">
+                    <i class="fas fa-comment"></i>
+                    <span>2</span>
+                  </div>
+                  <div class="stat-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Updated Jan 15</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Ticket 5 -->
+            <div class="ticket-card">
+              <div class="ticket-header">
+                <div class="ticket-info">
+                  <div class="ticket-meta">
+                    <span class="ticket-id">TKT-005</span>
+                    <span class="priority-badge priority-medium">
+                      <span class="priority-dot">●</span>
+                      MEDIUM
+                    </span>
+                  </div>
+                  <h3 class="ticket-title">Account setup assistance needed</h3>
+                </div>
+                <div class="status-badge status-resolved">
+                  <i class="fas fa-check-circle"></i>
+                  RESOLVED
+                </div>
+              </div>
+
+              <div class="customer-info">
+                <img
+                  src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=150&h=150&fit=crop&crop=face"
+                  alt="Jennifer Adams"
+                  class="customer-avatar"
+                />
+                <div class="customer-details">
+                  <p class="customer-name">Jennifer Adams</p>
+                  <p class="customer-email">jennifer.adams@startup.io</p>
+                </div>
+                <div class="assignee-info">
+                  <i class="fas fa-user"></i>
+                  <img
+                    src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face"
+                    alt="Emma Wilson"
+                    class="assignee-avatar"
+                  />
+                </div>
+              </div>
+
+              <div class="category-tags">
+                <span class="category-badge category-general">General</span>
+                <span class="tag-badge">#onboarding</span>
+                <span class="tag-badge">#setup</span>
+              </div>
+
+              <div class="last-message">
+                <p class="message-content">
+                  Perfect! The guide was very helpful and I was able to set
+                  everything up. Thank you so much for the assistance!
+                </p>
+                <div class="message-meta">
+                  <span class="message-author"
+                    >👤 Customer • Jennifer Adams</span
+                  >
+                  <span class="message-time">4:30 PM</span>
+                </div>
+              </div>
+
+              <div class="ticket-footer">
+                <div class="ticket-stats">
+                  <div class="stat-item">
+                    <i class="fas fa-comment"></i>
+                    <span>3</span>
+                  </div>
+                  <div class="stat-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Updated Jan 14</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
